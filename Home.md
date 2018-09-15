@@ -1,7 +1,4 @@
-# Home
-
-***
-
+# Getting started
 Welcome to the OnlineStoreToolkit wiki!
 This is a free toolkit that makes creating an online store easier.
 ## What is it?
